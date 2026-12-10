@@ -1,0 +1,10 @@
+name = "Reals"
+version = "0.1.0"
+defaultTargets = ["reals"]
+
+[[lean_lib]]
+name = "Reals"
+
+[[lean_exe]]
+name = "reals"
+root = "Main"
